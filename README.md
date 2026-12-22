@@ -104,17 +104,35 @@ The dashboard consists of three pages:
 ---
 
 ## How to Run
-1. Clone the repository.
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run notebooks in order:
-   - `01_data_cleaning.ipynb`
-   - `02_churn_model.ipynb`
-4. Open `powerbi/churn_dashboard.pbix` in Power BI Desktop.
+
+To view the existing dashboard, download [churn_dashboard.pbix](powerbi/churn_dashboard.pbix) and open it in Power BI Desktop. Python is only needed to rerun the analysis.
+
+### Run the notebooks
+
+With Python 3 and Git installed, start in a terminal:
+
+```bash
+git clone https://github.com/NK05/churn-analysis-powerbi.git
+cd churn-analysis-powerbi
+python -m venv .venv
+```
+
+Activate the environment with `.\.venv\Scripts\Activate.ps1` in Windows PowerShell or `source .venv/bin/activate` on macOS or Linux. If your system uses `python3`, use that command to create the environment.
+
+From the repository root, run:
+
+```bash
+python -m pip install -r requirements.txt
+cd notebooks
+jupyter notebook
+```
+
+Run all cells in each notebook in order. The notebooks use paths relative to `notebooks/` and overwrite the generated CSVs in `data/processed/`.
+
+1. [01_data_cleaning.ipynb](notebooks/01_data_cleaning.ipynb) reads the included raw data and writes separate datasets for modelling and reporting.
+2. [02_churn_model.ipynb](notebooks/02_churn_model.ipynb) trains the models and writes `churn_with_risk_scores.csv`.
+
+To use newly generated data in Power BI Desktop, check the report’s data source paths before refreshing.
 
 ## Author
 Nakai Mashamba
-
-
