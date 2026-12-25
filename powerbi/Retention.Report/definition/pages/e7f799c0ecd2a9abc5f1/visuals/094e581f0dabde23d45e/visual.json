@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "094e581f0dabde23d45e",
+  "position": {
+    "x": 32,
+    "y": 116,
+    "width": 1210,
+    "height": 50,
+    "z": 150832,
+    "tabOrder": 150832
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Choose a contract to compare workload and coverage. Each model used its own cutoff to target 80% recall.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#486177",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

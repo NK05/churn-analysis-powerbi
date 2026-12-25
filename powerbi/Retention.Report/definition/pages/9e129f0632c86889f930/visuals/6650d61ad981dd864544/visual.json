@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "6650d61ad981dd864544",
+  "position": {
+    "x": 32,
+    "y": 316,
+    "width": 1216,
+    "height": 50,
+    "z": 410832,
+    "tabOrder": 410832
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How many of the 500 had left?    /    All services",
+                    "textStyle": {
+                      "fontSize": "20pt",
+                      "color": "#142F49",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

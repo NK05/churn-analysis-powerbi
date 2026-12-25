@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ecda0b9f6ddd91d2eb75",
+  "position": {
+    "x": 32,
+    "y": 116,
+    "width": 1210,
+    "height": 50,
+    "z": 150832,
+    "tabOrder": 150832
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Filter by support or internet service. The original 500 stay fixed. Higher scores indicate a greater risk of leaving.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#486177",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

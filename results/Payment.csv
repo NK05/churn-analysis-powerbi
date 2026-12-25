@@ -1,0 +1,5 @@
+Payment,customers,left,churn,flagged
+Bank transfer (automatic),1544,258,0.16709844559585493,371
+Credit card (automatic),1522,232,0.15243101182654403,322
+Electronic check,2365,1071,0.4528541226215645,1709
+Mailed check,1612,308,0.19106699751861042,450

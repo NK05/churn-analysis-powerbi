@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "5fb7f7a96b61138c6558",
+  "position": {
+    "x": 32,
+    "y": 317,
+    "width": 590,
+    "height": 47,
+    "z": 412132,
+    "tabOrder": 412132
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Accounts flagged by tenure",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#007367",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

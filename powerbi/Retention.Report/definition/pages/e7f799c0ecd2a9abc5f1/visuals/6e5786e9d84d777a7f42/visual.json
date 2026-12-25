@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "6e5786e9d84d777a7f42",
+  "position": {
+    "x": 32,
+    "y": 12,
+    "width": 1210,
+    "height": 38,
+    "z": 15632,
+    "tabOrder": 15632
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "RETENTION    /    03    /    BROADER REVIEW",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#007367",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

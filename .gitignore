@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .DS_Store
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json

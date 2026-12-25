@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "4e207eea3551e2bcc36e",
+  "position": {
+    "x": 646,
+    "y": 317,
+    "width": 600,
+    "height": 47,
+    "z": 412746,
+    "tabOrder": 412746
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Coverage by contract",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#007367",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

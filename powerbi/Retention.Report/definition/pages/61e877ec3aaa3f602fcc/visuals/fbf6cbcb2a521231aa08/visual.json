@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "fbf6cbcb2a521231aa08",
+  "position": {
+    "x": 32,
+    "y": 51,
+    "width": 1210,
+    "height": 64,
+    "z": 66332,
+    "tabOrder": 66332
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Which accounts made the list?",
+                    "textStyle": {
+                      "fontSize": "28pt",
+                      "color": "#142F49",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

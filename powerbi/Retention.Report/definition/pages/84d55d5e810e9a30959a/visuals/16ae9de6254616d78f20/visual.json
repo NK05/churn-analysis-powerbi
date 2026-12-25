@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "16ae9de6254616d78f20",
+  "position": {
+    "x": 32,
+    "y": 168,
+    "width": 590,
+    "height": 42,
+    "z": 218432,
+    "tabOrder": 218432
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Contract",
+                    "textStyle": {
+                      "fontSize": "17pt",
+                      "color": "#007367",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

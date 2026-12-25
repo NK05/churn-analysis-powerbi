@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ab8de5ee355ddb2509f3",
+  "position": {
+    "x": 32,
+    "y": 627,
+    "width": 1216,
+    "height": 80,
+    "z": 815132,
+    "tabOrder": 815132
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "I chose the fibre rule after seeing the scores. I’d test both lists on a later group. The difference doesn’t tell us how many customers would stay after a call.",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "color": "#486177",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

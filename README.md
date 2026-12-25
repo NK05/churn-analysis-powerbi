@@ -1,138 +1,55 @@
-# Customer Churn Analysis with Machine Learning & Power BI
+# Who would you call if you only had 500 calls?
 
-## 📌 Project Overview
-Customer churn refers to customers who stop using a company’s services.
-This project builds an end-to-end churn analysis pipeline that:
-- Cleans and prepares real-world customer data
-- Trains and evaluates churn prediction models
-- Optimises the model for business objectives
-- Delivers actionable insights through a Power BI dashboard
+I ranked 7,043 telecom customers by their risk of leaving. **391 of the first 500 had left.** That sounded promising until I tried a rule a retention team could use without a model.
 
-The focus is on **early identification of at-risk customers** to support
-targeted retention strategies.
+I started with customers on month-to-month fibre plans and picked the 500 who’d signed up most recently. That list included **379 customers who left**. With the same 500 calls, the model identified 12 more people who’d left.
 
----
+![Power BI comparison of three 500-call lists](docs/Overview.png)
 
-## 📊 Dataset
-- Source: Telco-style customer churn dataset
-- Records: ~7,000 customers
-- Target variable: `Churn` (Yes / No)
+[View all four Power BI pages](docs/Retention.pdf)
 
----
+## Would I use the model?
 
-## 🧹 Phase 1 & 2: Data Cleaning and Preparation
-Notebook: `01_data_cleaning.ipynb`
+I’d test it against the fibre rule first. The lists [had 287 customers in common](results/overlap.csv). Switching to the model would change 213 of the calls. Of the customers only the model picked, 151 left. Of those only the rule picked, 139 left.
 
-Key steps:
-- Data quality checks and missing value handling
-- Feature engineering (tenure groups, pricing buckets)
-- Churn-rate analysis to assess feature relevance
-- Cardinality checks for categorical variables
-- One-hot encoding for modeling
-- Separation of modeling data and BI-ready data
+That’s a small difference for a team taking on the work of maintaining a model. I also had the benefit of hindsight. I tried the fibre rule after seeing that 491 of the model’s first 500 customers had fibre service and all 500 had monthly contracts. I’d fix both approaches in advance and compare them on a later group.
 
-Exports:
-- `final_churn_dataset.csv` (model-ready)
-- `final_churn_dataset_powerbi.csv` (includes customerID for reporting)
+I compared logistic regression and random forests across five test groups. Each customer’s score came from a model trained without their record. I chose models and cutoffs for broad coverage, then checked how well the scores ranked customers under a 500-call limit. [How I tested the models](docs/REBUILD.md)
 
----
+## What a 500-call limit leaves out
 
-## 🤖 Phase 3: Churn Modeling
-Notebook: `02_churn_model.ipynb`
+Of the 1,869 customers who left, **1,478 fell outside the first 500**. If the team wanted to reach more of them, how much work would that take?
 
-Models evaluated:
-- Logistic Regression (balanced)
-- Random Forest
+| Approach | Accounts to review | Left | Stayed | Share of all departures found |
+|---|---:|---:|---:|---:|
+| First 500 by score | 500 | 391 | 109 | 20.9% |
+| Broader review | 2,852 | 1,479 | 1,373 | 79.1% |
 
-### Model Selection
-Logistic Regression was selected as the final model because:
-- It achieved higher churn recall and similar ROC-AUC
-- It was easier to calibrate using decision thresholds
-- It offers better interpretability
-- Following **Occam’s Razor**, the simpler model was preferred when performance was comparable
+For the broader review I aimed to identify 80% of departures during training. Each training group produced its own cutoff, so the flagged list differs from simply taking the highest 2,852 scores. [Compare other workloads](results/workload.csv).
 
-### Final Model Configuration
-- Model: Logistic Regression
-- Class weighting: Balanced
-- Regularisation: C = 0.05
-- Decision threshold: 0.45 (recall–precision trade-off)
+## Would a call make a difference?
 
-### Final Performance (Test Set)
-- Recall (Churn = Yes): ~85%
-- Precision (Churn = Yes): ~49%
-- ROC-AUC: ~0.84
+The sample tells me who left. It can’t tell me who would have stayed after a call. I’d randomly offer a service review to some eligible customers and keep usual support for the others. I’d compare cancellations, complaints and the cost per additional customer retained before expanding outreach.
 
----
+## Try the filters
 
-## 📈 Power BI Dashboard
-File: `powerbi/churn_dashboard.pbix`
+On **500 calls**, choose DSL. Just nine of the 500 had DSL, and seven of those nine left. Changing the filter shows who made the original list. It doesn’t pick a new set of 500.
 
-The dashboard consists of three pages:
+On **Broader review**, switch between contracts. The overall 79.1% hides a gap that would change where I’d rely on the model.
 
-### 1. Executive Overview
-- Overall churn risk
-- Predicted at-risk customers
-- Key service and contract drivers
+| Contract | Departures identified | Total departures | Share found |
+|---|---:|---:|---:|
+| Month-to-month | 1,450 | 1,655 | 87.6% |
+| One year | 29 | 166 | 17.5% |
+| Two years | 0 | 48 | 0.0% |
 
-### 2. Churn Drivers
-- Contract type
-- Internet service
-- Tech support
-- Payment method
-- Customer tenure and pricing segments
+I’d investigate the missed departures on longer contracts before using this approach across the business.
 
-### 3. At-Risk Customers
-- Customer-level churn probabilities
-- Risk bands (Low / Medium / High)
-- Drill-through for targeted retention actions
+## Explore the analysis
 
----
+- **Power BI Desktop** — Download the full repository, open [Retention.pbip](powerbi/Retention.pbip) and choose **Home → Refresh**. The data is embedded. Use the filters on the first three pages to explore the results. The cards update for your selection. The benchmark on page one always compares three complete lists of 500.
+- **Methods** — [Rebuild and check the results](docs/REBUILD.md) or inspect [the scoring code](analysis.py) and [selection rules](workload.py).
+- **Source** — [IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv). These are sample records for analysis only.
+- **Earlier work** — The [original notebooks and dashboard](https://github.com/NK05/churn-analysis-powerbi/tree/9cf827d) document my first approach.
 
-## 🚀 Key Outcomes
-- Built a recall-optimised churn prediction model
-- Converted machine learning output into business-ready insights
-- Delivered a dashboard suitable for decision-makers and operations teams
-
----
-
-## 🛠️ Tech Stack
-- Python (pandas, numpy, scikit-learn)
-- Jupyter Notebook
-- Power BI
-- Git & GitHub
-
----
-
-## How to Run
-
-To view the existing dashboard, download [churn_dashboard.pbix](powerbi/churn_dashboard.pbix) and open it in Power BI Desktop. Python is only needed to rerun the analysis.
-
-### Run the notebooks
-
-With Python 3 and Git installed, start in a terminal:
-
-```bash
-git clone https://github.com/NK05/churn-analysis-powerbi.git
-cd churn-analysis-powerbi
-python -m venv .venv
-```
-
-Activate the environment with `.\.venv\Scripts\Activate.ps1` in Windows PowerShell or `source .venv/bin/activate` on macOS or Linux. If your system uses `python3`, use that command to create the environment.
-
-From the repository root, run:
-
-```bash
-python -m pip install -r requirements.txt
-cd notebooks
-jupyter notebook
-```
-
-Run all cells in each notebook in order. The notebooks use paths relative to `notebooks/` and overwrite the generated CSVs in `data/processed/`.
-
-1. [01_data_cleaning.ipynb](notebooks/01_data_cleaning.ipynb) reads the included raw data and writes separate datasets for modelling and reporting.
-2. [02_churn_model.ipynb](notebooks/02_churn_model.ipynb) trains the models and writes `churn_with_risk_scores.csv`.
-
-To use newly generated data in Power BI Desktop, check the report’s data source paths before refreshing.
-
-## Author
 Nakai Mashamba

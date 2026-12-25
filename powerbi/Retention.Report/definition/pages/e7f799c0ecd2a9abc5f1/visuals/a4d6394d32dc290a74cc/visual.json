@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "a4d6394d32dc290a74cc",
+  "position": {
+    "x": 646,
+    "y": 575,
+    "width": 600,
+    "height": 115,
+    "z": 748146,
+    "tabOrder": 748146
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Across all contracts, the review caught 87.6% of monthly departures, 17.5% on one-year plans and none of the 48 on two-year plans.",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "color": "#486177",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

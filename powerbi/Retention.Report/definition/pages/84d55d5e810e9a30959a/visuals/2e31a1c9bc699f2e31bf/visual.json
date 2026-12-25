@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "2e31a1c9bc699f2e31bf",
+  "position": {
+    "x": 32,
+    "y": 51,
+    "width": 1210,
+    "height": 64,
+    "z": 66332,
+    "tabOrder": 66332
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Where was churn highest?",
+                    "textStyle": {
+                      "fontSize": "28pt",
+                      "color": "#142F49",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "5a5685c046931bc16f10",
+  "position": {
+    "x": 32,
+    "y": 434,
+    "width": 590,
+    "height": 42,
+    "z": 564232,
+    "tabOrder": 564232
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Monthly charge",
+                    "textStyle": {
+                      "fontSize": "17pt",
+                      "color": "#007367",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "e7f799c0ecd2a9abc5f1",
+  "displayName": "Broader review",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}
